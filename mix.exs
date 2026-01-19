@@ -73,11 +73,11 @@ defmodule Absinthe.Mixfile do
     [
       {:nimble_parsec, "~> 0.5 or ~> 1.0"},
       {:telemetry, "~> 1.0 or ~> 0.4"},
-      {:dataloader, "~> 1.0.0", optional: true},
+      {:dataloader, "~> 2.0", optional: true},
       {:decimal, "~> 1.0 or ~> 2.0", optional: true},
       {:ex_doc, "~> 0.22", only: :dev},
       {:benchee, ">= 1.0.0", only: :dev},
-      {:dialyxir, "~> 1.1.0", only: [:dev, :test], runtime: false},
+      {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
       {:mix_test_watch, "~> 1.0", only: :dev, runtime: false},
       {:makeup_graphql, "~> 0.1.0", only: :dev}
     ]
